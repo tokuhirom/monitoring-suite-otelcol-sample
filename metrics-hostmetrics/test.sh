@@ -6,9 +6,8 @@ echo "Starting test environment..."
 docker compose --profile test down --remove-orphans
 
 # 環境変数を設定
-export SAKURA_MONITORINGSUITE_METRICS_ENDPOINT=http://prometheus:9090/api/v1/write
-export TLS_INSECURE=true
-export SAKURA_MONITORINGSUITE_METRICS_CREDENTIALS=dummy
+export SACLOUD_METRICS_ENDPOINT=http://prometheus:9090/api/v1/write
+export SACLOUD_METRICS_TOKEN=dummy
 
 # テスト環境を起動
 docker compose --profile test up -d
