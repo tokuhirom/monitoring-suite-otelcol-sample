@@ -20,6 +20,10 @@ processors:
       - key: sample.name
         value: "metrics-otlp"
         action: insert
+      # sacloud exporter には external_labels が無いので、全メトリクスに付けたいラベルは resource attribute で付与します｡
+      - key: region
+        value: "tokyo"
+        action: insert
 
 exporters:
   # メトリクスの exporter

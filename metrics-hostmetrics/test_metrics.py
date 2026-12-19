@@ -8,6 +8,7 @@
 # ///
 
 import os
+import sys
 import time
 import pytest
 import requests
@@ -57,4 +58,4 @@ def test_cpu_metrics_with_labels():
 
 
 if __name__ == "__main__":
-    pytest.main([__file__, "-v", "-s"])
+    sys.exit(pytest.main([__file__, "-v", "-s"]))
